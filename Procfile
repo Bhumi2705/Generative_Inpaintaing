@@ -1,0 +1,1 @@
+web: cd AI_Smart_Inpainting && streamlit run app.py --server.port=$PORT --server.address=0.0.0.0

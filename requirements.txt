@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers
+diffusers
+Pillow
+numpy
+accelerate
+safetensors
+opencv-python
